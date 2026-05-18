@@ -1,0 +1,43 @@
+<!-- index.html - поздравительная страница с подключением стилей и интерактивного конфетти -->
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>С днем рождения!</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="confettiCanvas" aria-hidden="true"></canvas>
+
+  <div class="floating-scene" aria-hidden="true">
+    <span class="balloon balloon-one"></span>
+    <span class="balloon balloon-two"></span>
+    <span class="balloon balloon-three"></span>
+    <span class="heart heart-one"></span>
+    <span class="heart heart-two"></span>
+    <span class="star star-one"></span>
+    <span class="star star-two"></span>
+    <span class="star star-three"></span>
+  </div>
+
+  <main class="page">
+    <section class="greeting-card" aria-label="Поздравление с днем рождения">
+      <div class="card-shine" aria-hidden="true"></div>
+      <h1 class="greeting-title">С днём рождения!</h1>
+      <p class="greeting-text">
+        Пусть этот день будет наполнен улыбками, радостью и приятными сюрпризами.
+        Желаю тебе оставаться такой же яркой, искренней и невероятной.
+        Пусть в жизни будет больше моментов, от которых захватывает дух, а рядом
+        всегда будут люди, которые тебя ценят и любят. Сияй, мечтай и никогда не
+        останавливайся на достигнутом!
+      </p>
+      <button class="surprise-button" id="surpriseButton" type="button">
+        Сюрприз!
+      </button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
